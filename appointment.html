@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prendre Rendez-vous - Centre Imane Belmadani</title>
+    <meta name="description" content="Prenez rendez-vous en ligne pour une consultation psychologique au cabinet ou en ligne">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="assets/images/logo.png" alt="Centre Imane Belmadani" class="logo-img">
+                    <span class="logo-text">Centre Imane Belmadani</span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Consultations</a></li>
+                    <li><a href="formations.html">Formations</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="appointment.html" class="btn-nav active">Prendre RDV</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Prendre Rendez-vous</h1>
+            <p>Réservez votre consultation en quelques clics</p>
+        </div>
+    </section>
+
+    <!-- Appointment Form Section -->
+    <section class="appointment-section">
+        <div class="container">
+            <div class="appointment-wrapper">
+                <div class="appointment-info">
+                    <h2>Informations Importantes</h2>
+                    
+                    <div class="info-card">
+                        <i class="fas fa-calendar-check"></i>
+                        <h3>Confirmation Immédiate</h3>
+                        <p>Vous recevrez une confirmation par email dans les 24h avec tous les détails de votre rendez-vous.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>Horaires Flexibles</h3>
+                        <p>Du lundi au samedi, de 9h à 19h. Consultations en soirée disponibles sur demande.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Confidentialité Garantie</h3>
+                        <p>Toutes vos informations sont traitées de manière strictement confidentielle.</p>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Besoin d'Aide ?</h3>
+                        <p>Contactez-nous au +213 XXX XXX XXX pour toute question.</p>
+                    </div>
+
+                    <div class="pricing-info">
+                        <h3>Tarifs Consultations</h3>
+                        <ul>
+                            <li><strong>Consultation individuelle :</strong> 3000 DA</li>
+                            <li><strong>Consultation couple/famille :</strong> 4000 DA</li>
+                            <li><strong>Consultation enfant :</strong> 2500 DA</li>
+                            <li><strong>Consultation en ligne :</strong> 2500 DA</li>
+                            <li><strong>Bilan psychologique :</strong> Sur devis</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="appointment-form-container">
+                    <form class="appointment-form" id="appointmentForm">
+                        <h2>Formulaire de Rendez-vous</h2>
+                        
+                        <div class="form-group">
+                            <label for="nom">Nom *</label>
+                            <input type="text" id="nom" name="nom" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="prenom">Prénom *</label>
+                            <input type="text" id="prenom" name="prenom" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telephone">Téléphone *</label>
+                            <input type="tel" id="telephone" name="telephone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="type-consultation">Type de Consultation *</label>
+                            <select id="type-consultation" name="type-consultation" required>
+                                <option value="">-- Choisir --</option>
+                                <option value="individuelle">Thérapie Individuelle</option>
+                                <option value="couple">Thérapie de Couple</option>
+                                <option value="familiale">Thérapie Familiale</option>
+                                <option value="enfant">Enfant / Adolescent</option>
+                                <option value="tests">Tests Psychotechniques</option>
+                                <option value="coaching">Coaching Personnel</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mode-consultation">Mode de Consultation *</label>
+                            <select id="mode-consultation" name="mode-consultation" required>
+                                <option value="">-- Choisir --</option>
+                                <option value="cabinet">Au cabinet (présentiel)</option>
+                                <option value="en-ligne">En ligne (visioconférence)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date-rdv">Date Souhaitée *</label>
+                                <input type="date" id="date-rdv" name="date-rdv" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="heure-rdv">Heure Souhaitée *</label>
+                                <select id="heure-rdv" name="heure-rdv" required>
+                                    <option value="">-- Choisir --</option>
+                                    <option value="09:00">09:00</option>
+                                    <option value="10:00">10:00</option>
+                                    <option value="11:00">11:00</option>
+                                    <option value="12:00">12:00</option>
+                                    <option value="14:00">14:00</option>
+                                    <option value="15:00">15:00</option>
+                                    <option value="16:00">16:00</option>
+                                    <option value="17:00">17:00</option>
+                                    <option value="18:00">18:00</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="premiere-consultation">Est-ce votre première consultation ?</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="premiere-consultation" value="oui" checked>
+                                    <span>Oui</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="premiere-consultation" value="non">
+                                    <span>Non</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message ou Motif de Consultation (optionnel)</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Décrivez brièvement la raison de votre consultation..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="conditions" required>
+                                <span>J'accepte que mes données soient utilisées pour le traitement de ma demande de rendez-vous *</span>
+                            </label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="annulation">
+                                <span>J'ai pris connaissance de la politique d'annulation (préavis de 48h)</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-calendar-check"></i> Confirmer le rendez-vous
+                        </button>
+
+                        <div class="form-message" id="formMessage"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Urgence Section -->
+    <section class="urgence-section">
+        <div class="container">
+            <div class="urgence-box">
+                <i class="fas fa-exclamation-triangle"></i>
+                <h3>En Cas d'Urgence</h3>
+                <p>
+                    Si vous êtes en situation de crise ou d'urgence psychologique, veuillez contacter immédiatement 
+                    les services d'urgence ou appeler le numéro d'urgence national : <strong>104</strong>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="Centre Imane Belmadani">
+                        <h3>Centre Imane Belmadani</h3>
+                    </div>
+                    <p>Votre bien-être mental est notre priorité. Cabinet de psychologie professionnel à Alger.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="services.html">Consultations</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Nos Services</h4>
+                    <ul>
+                        <li><a href="services.html#individuelle">Thérapie Individuelle</a></li>
+                        <li><a href="services.html#couple">Thérapie de Couple</a></li>
+                        <li><a href="services.html#familiale">Thérapie Familiale</a></li>
+                        <li><a href="services.html#enfants">Enfants & Adolescents</a></li>
+                        <li><a href="services.html#tests">Tests Psychotechniques</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Alger, Algérie</li>
+                        <li><i class="fas fa-phone"></i> +213 XXX XXX XXX</li>
+                        <li><i class="fas fa-envelope"></i> contact@imane-psy.dz</li>
+                        <li>
+                            <div class="social-links">
+                                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Centre Imane Belmadani - Psychologue. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/213XXXXXXXXX" class="whatsapp-float" target="_blank" aria-label="Contact WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

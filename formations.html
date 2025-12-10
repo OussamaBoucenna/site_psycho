@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formations - Centre Imane Belmadani</title>
+    <meta name="description" content="Formations professionnelles en psychologie - à venir, en cours et déjà réalisées">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="assets/images/logo.png" alt="Centre Imane Belmadani" class="logo-img">
+                    <span class="logo-text">Centre Imane Belmadani</span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Consultations</a></li>
+                    <li><a href="formations.html" class="active">Formations</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="appointment.html" class="btn-nav">Prendre RDV</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Formations Professionnelles</h1>
+            <p>Développez vos compétences en psychologie</p>
+        </div>
+    </section>
+
+    <!-- Formation Tabs -->
+    <section class="formations-tabs-section">
+        <div class="container">
+            <div class="tabs-container">
+                <button class="tab-btn active" data-tab="avenir">
+                    <i class="fas fa-calendar-plus"></i> Formations à Venir
+                </button>
+                <button class="tab-btn" data-tab="encours">
+                    <i class="fas fa-spinner"></i> En Cours
+                </button>
+                <button class="tab-btn" data-tab="realisees">
+                    <i class="fas fa-check-circle"></i> Déjà Réalisées
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formations à Venir -->
+    <section class="formations-content active" id="avenir">
+        <div class="container">
+            <h2 class="section-title center">Formations à Venir</h2>
+            <p class="section-subtitle center">Inscrivez-vous dès maintenant</p>
+            
+            <div class="formations-grid">
+                <div class="formation-card upcoming">
+                    <div class="formation-badge">
+                        <i class="fas fa-calendar"></i>
+                        <span>Places limitées</span>
+                    </div>
+                    <div class="formation-image">
+                        <img src="assets/images/formation-tcc.jpg" alt="Formation TCC">
+                    </div>
+                    <div class="formation-content">
+                        <h3>Thérapie Cognitivo-Comportementale (TCC) - Niveau Avancé</h3>
+                        <div class="formation-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>15-17 Mars 2025</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Alger (Présentiel)</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <span>24 heures</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-users"></i>
+                                <span>15 participants max</span>
+                            </div>
+                        </div>
+                        <p>
+                            Formation approfondie sur les techniques avancées de TCC pour traiter les troubles anxieux, 
+                            dépressifs et les troubles de la personnalité. Cas cliniques et supervision inclus.
+                        </p>
+                        <div class="formation-price">
+                            <span class="price">25 000 DA</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="openRegistrationModal('TCC Avancé')">
+                            <i class="fas fa-user-plus"></i> S'inscrire
+                        </button>
+                    </div>
+                </div>
+
+                <div class="formation-card upcoming">
+                    <div class="formation-badge online">
+                        <i class="fas fa-laptop"></i>
+                        <span>En ligne</span>
+                    </div>
+                    <div class="formation-image">
+                        <img src="assets/images/formation-trauma.jpg" alt="Formation Trauma">
+                    </div>
+                    <div class="formation-content">
+                        <h3>Prise en Charge des Traumatismes Psychologiques</h3>
+                        <div class="formation-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>5-7 Avril 2025</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-laptop"></i>
+                                <span>En ligne (Zoom)</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <span>18 heures</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-users"></i>
+                                <span>20 participants max</span>
+                            </div>
+                        </div>
+                        <p>
+                            Apprenez les meilleures pratiques pour accompagner les personnes ayant vécu un traumatisme : 
+                            EMDR, thérapie des schémas, techniques de stabilisation.
+                        </p>
+                        <div class="formation-price">
+                            <span class="price">18 000 DA</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="openRegistrationModal('Traumatismes')">
+                            <i class="fas fa-user-plus"></i> S'inscrire
+                        </button>
+                    </div>
+                </div>
+
+                <div class="formation-card upcoming">
+                    <div class="formation-badge">
+                        <i class="fas fa-star"></i>
+                        <span>Nouveau</span>
+                    </div>
+                    <div class="formation-image">
+                        <img src="assets/images/formation-enfants.jpg" alt="Formation Enfants">
+                    </div>
+                    <div class="formation-content">
+                        <h3>Psychologie de l'Enfant et de l'Adolescent</h3>
+                        <div class="formation-meta">
+                            <div class="meta-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>12-14 Mai 2025</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Alger (Présentiel)</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <span>20 heures</span>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-users"></i>
+                                <span>12 participants max</span>
+                            </div>
+                        </div>
+                        <p>
+                            Techniques thérapeutiques spécifiques pour enfants et adolescents : thérapie par le jeu, 
+                            art-thérapie, approches familiales systémiques.
+                        </p>
+                        <div class="formation-price">
+                            <span class="price">22 000 DA</span>
+                        </div>
+                        <button class="btn btn-primary" onclick="openRegistrationModal('Enfants Adolescents')">
+                            <i class="fas fa-user-plus"></i> S'inscrire
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formations en Cours -->
+    <section class="formations-content" id="encours">
+        <div class="container">
+            <h2 class="section-title center">Formations en Cours</h2>
+            <p class="section-subtitle center">Sessions actuellement en déroulement</p>
+            
+            <div class="current-formations">
+                <div class="current-formation-card">
+                    <div class="current-header">
+                        <h3>Certification en Thérapie Familiale Systémique</h3>
+                        <span class="current-badge">En cours</span>
+                    </div>
+                    <div class="progress-info">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 60%"></div>
+                        </div>
+                        <span class="progress-text">60% complété - Module 3/5</span>
+                    </div>
+                    <div class="current-details">
+                        <div class="detail-item">
+                            <i class="fas fa-calendar"></i>
+                            <span>Janvier - Juin 2025</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-users"></i>
+                            <span>18 participants</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>120 heures totales</span>
+                        </div>
+                    </div>
+                    <div class="programme-resume">
+                        <h4>Programme en cours :</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Module 1 : Fondements de la thérapie systémique (Complété)</li>
+                            <li><i class="fas fa-check"></i> Module 2 : Techniques d'intervention familiale (Complété)</li>
+                            <li><i class="fas fa-spinner"></i> Module 3 : Supervision et cas cliniques (En cours)</li>
+                            <li><i class="fas fa-circle"></i> Module 4 : Approches spécifiques (À venir)</li>
+                            <li><i class="fas fa-circle"></i> Module 5 : Certification finale (À venir)</li>
+                        </ul>
+                    </div>
+                    <div class="documents">
+                        <h4>Documents disponibles :</h4>
+                        <a href="#" class="doc-link"><i class="fas fa-file-pdf"></i> Support Module 3.pdf</a>
+                        <a href="#" class="doc-link"><i class="fas fa-file-pdf"></i> Études de cas.pdf</a>
+                        <a href="#" class="doc-link"><i class="fas fa-video"></i> Replay séances précédentes</a>
+                    </div>
+                </div>
+
+                <div class="current-formation-card">
+                    <div class="current-header">
+                        <h3>Gestion du Stress et Prévention du Burn-out</h3>
+                        <span class="current-badge">En cours</span>
+                    </div>
+                    <div class="progress-info">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 35%"></div>
+                        </div>
+                        <span class="progress-text">35% complété - Semaine 2/6</span>
+                    </div>
+                    <div class="current-details">
+                        <div class="detail-item">
+                            <i class="fas fa-calendar"></i>
+                            <span>Février - Mars 2025</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-users"></i>
+                            <span>25 participants (En ligne)</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <span>36 heures totales</span>
+                        </div>
+                    </div>
+                    <div class="programme-resume">
+                        <h4>Programme en cours :</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Semaine 1 : Comprendre le stress professionnel (Complété)</li>
+                            <li><i class="fas fa-spinner"></i> Semaine 2 : Techniques de relaxation et mindfulness (En cours)</li>
+                            <li><i class="fas fa-circle"></i> Semaine 3-6 : Stratégies d'intervention (À venir)</li>
+                        </ul>
+                    </div>
+                    <div class="documents">
+                        <h4>Documents disponibles :</h4>
+                        <a href="#" class="doc-link"><i class="fas fa-file-pdf"></i> Guide du participant.pdf</a>
+                        <a href="#" class="doc-link"><i class="fas fa-file-audio"></i> Exercices de relaxation.mp3</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formations Déjà Réalisées -->
+    <section class="formations-content" id="realisees">
+        <div class="container">
+            <h2 class="section-title center">Formations Déjà Réalisées</h2>
+            <p class="section-subtitle center">Nos formations passées avec succès</p>
+            
+            <div class="past-formations">
+                <div class="past-formation-item">
+                    <div class="past-year">2024</div>
+                    <div class="past-content">
+                        <div class="past-image">
+                            <img src="assets/images/formation-past-1.jpg" alt="Formation 2024">
+                        </div>
+                        <div class="past-info">
+                            <h3>Introduction à la Psychopathologie Clinique</h3>
+                            <p>
+                                Formation intensive de 40 heures sur les principaux troubles mentaux et leur prise en charge. 
+                                Plus de 30 professionnels formés avec succès.
+                            </p>
+                            <div class="past-stats">
+                                <span><i class="fas fa-users"></i> 32 participants</span>
+                                <span><i class="fas fa-star"></i> 4.8/5 satisfaction</span>
+                                <span><i class="fas fa-calendar"></i> Septembre 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="past-formation-item">
+                    <div class="past-year">2024</div>
+                    <div class="past-content">
+                        <div class="past-image">
+                            <img src="assets/images/formation-past-2.jpg" alt="Formation 2024">
+                        </div>
+                        <div class="past-info">
+                            <h3>Thérapie de Couple : Approches Modernes</h3>
+                            <p>
+                                Formation complète sur les différentes approches thérapeutiques pour les couples : 
+                                TCC, systémique, Imago, et thérapie émotionnelle.
+                            </p>
+                            <div class="past-stats">
+                                <span><i class="fas fa-users"></i> 20 participants</span>
+                                <span><i class="fas fa-star"></i> 4.9/5 satisfaction</span>
+                                <span><i class="fas fa-calendar"></i> Juin 2024</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="past-formation-item">
+                    <div class="past-year">2023</div>
+                    <div class="past-content">
+                        <div class="past-image">
+                            <img src="assets/images/formation-past-3.jpg" alt="Formation 2023">
+                        </div>
+                        <div class="past-info">
+                            <h3>EMDR et Traitement des Traumatismes</h3>
+                            <p>
+                                Formation certifiante EMDR niveau 1 avec pratique supervisée. Formation reconnue 
+                                internationalement pour le traitement du TSPT.
+                            </p>
+                            <div class="past-stats">
+                                <span><i class="fas fa-users"></i> 15 participants</span>
+                                <span><i class="fas fa-star"></i> 5.0/5 satisfaction</span>
+                                <span><i class="fas fa-calendar"></i> Novembre 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="past-formation-item">
+                    <div class="past-year">2023</div>
+                    <div class="past-content">
+                        <div class="past-image">
+                            <img src="assets/images/formation-past-4.jpg" alt="Formation 2023">
+                        </div>
+                        <div class="past-info">
+                            <h3>Développement Personnel et Coaching</h3>
+                            <p>
+                                Formation sur les outils de coaching professionnel et de développement personnel 
+                                pour accompagner les clients vers leurs objectifs.
+                            </p>
+                            <div class="past-stats">
+                                <span><i class="fas fa-users"></i> 28 participants</span>
+                                <span><i class="fas fa-star"></i> 4.7/5 satisfaction</span>
+                                <span><i class="fas fa-calendar"></i> Mars 2023</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Modal -->
+    <div class="modal" id="registrationModal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeRegistrationModal()">&times;</span>
+            <h2>Inscription à la Formation</h2>
+            <form class="registration-form" id="registrationForm">
+                <input type="hidden" id="formation-name" name="formation-name">
+                
+                <div class="form-group">
+                    <label for="reg-nom">Nom complet *</label>
+                    <input type="text" id="reg-nom" name="nom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-email">Email *</label>
+                    <input type="email" id="reg-email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-telephone">Téléphone *</label>
+                    <input type="tel" id="reg-telephone" name="telephone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-profession">Profession *</label>
+                    <select id="reg-profession" name="profession" required>
+                        <option value="">-- Choisir --</option>
+                        <option value="psychologue">Psychologue</option>
+                        <option value="etudiant">Étudiant en psychologie</option>
+                        <option value="medecin">Médecin</option>
+                        <option value="infirmier">Infirmier(ère)</option>
+                        <option value="educateur">Éducateur</option>
+                        <option value="autre">Autre professionnel</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-paiement">Mode de paiement souhaité *</label>
+                    <select id="reg-paiement" name="paiement" required>
+                        <option value="">-- Choisir --</option>
+                        <option value="especes">Espèces</option>
+                        <option value="virement">Virement bancaire</option>
+                        <option value="ccp">CCP</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-message">Message (optionnel)</label>
+                    <textarea id="reg-message" name="message" rows="3"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">
+                    <i class="fas fa-check"></i> Confirmer l'inscription
+                </button>
+
+                <div class="form-message" id="regFormMessage"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Intéressé par Nos Formations ?</h2>
+                <p>Contactez-nous pour plus d'informations ou pour créer une formation sur mesure</p>
+                <a href="contact.html" class="btn btn-white">
+                    <i class="fas fa-envelope"></i> Nous contacter
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="Centre Imane Belmadani">
+                        <h3>Centre Imane Belmadani</h3>
+                    </div>
+                    <p>Votre bien-être mental est notre priorité. Cabinet de psychologie professionnel à Alger.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="services.html">Consultations</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Nos Services</h4>
+                    <ul>
+                        <li><a href="services.html#individuelle">Thérapie Individuelle</a></li>
+                        <li><a href="services.html#couple">Thérapie de Couple</a></li>
+                        <li><a href="services.html#familiale">Thérapie Familiale</a></li>
+                        <li><a href="services.html#enfants">Enfants & Adolescents</a></li>
+                        <li><a href="services.html#tests">Tests Psychotechniques</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Alger, Algérie</li>
+                        <li><i class="fas fa-phone"></i> +213 XXX XXX XXX</li>
+                        <li><i class="fas fa-envelope"></i> contact@imane-psy.dz</li>
+                        <li>
+                            <div class="social-links">
+                                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Centre Imane Belmadani - Psychologue. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/213XXXXXXXXX" class="whatsapp-float" target="_blank" aria-label="Contact WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

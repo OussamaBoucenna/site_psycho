@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Placeholders - Centre Imane Belmadani</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            padding: 40px 20px;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            color: #C2185B;
+            margin-bottom: 10px;
+        }
+        
+        p {
+            color: #666;
+            margin-bottom: 30px;
+        }
+        
+        .placeholder-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .placeholder-item {
+            background: #fafafa;
+            padding: 20px;
+            border-radius: 8px;
+            border: 2px solid #e0e0e0;
+        }
+        
+        .placeholder-item h3 {
+            color: #2C3E50;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        .placeholder-item p {
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+        
+        .placeholder-image {
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #C2185B, #E91E63);
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            padding: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .size-info {
+            background: #FFF3CD;
+            padding: 10px;
+            border-radius: 5px;
+            font-size: 0.85rem;
+            color: #856404;
+            margin-bottom: 10px;
+        }
+        
+        .download-btn {
+            background: #C2185B;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+        }
+        
+        .download-btn:hover {
+            background: #8E1244;
+        }
+        
+        .instructions {
+            background: #E3F2FD;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #2196F3;
+        }
+        
+        .instructions h2 {
+            color: #1976D2;
+            margin-bottom: 10px;
+        }
+        
+        .instructions ol {
+            margin-left: 20px;
+        }
+        
+        .instructions li {
+            margin-bottom: 8px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Temporary Image Placeholders</h1>
+        <p>Until you have your actual images, use these temporary placeholder links in your website.</p>
+        
+        <div class="instructions">
+            <h2>📝 How to Use:</h2>
+            <ol>
+                <li>Copy the URL from the "Temporary Link" section below</li>
+                <li>Open your HTML file (e.g., index.html)</li>
+                <li>Find the image tag: <code>&lt;img src="assets/images/filename.jpg"&gt;</code></li>
+                <li>Replace with: <code>&lt;img src="COPIED_URL"&gt;</code></li>
+                <li>Save and refresh your browser</li>
+                <li>Replace with real images before launch!</li>
+            </ol>
+        </div>
+        
+        <div class="placeholder-grid">
+            <!-- Logo -->
+            <div class="placeholder-item">
+                <h3>Logo</h3>
+                <div class="size-info">Recommended: 120x120px PNG</div>
+                <div class="placeholder-image">CENTRE<br>IMANE<br>BELMADANI</div>
+                <p><strong>File:</strong> logo.png</p>
+                <p><strong>Temporary Link:</strong></p>
+                <input type="text" value="https://via.placeholder.com/120x120/C2185B/FFFFFF?text=Logo" style="width: 100%; padding: 8px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select()">
+            </div>
+            
+            <!-- Psychologist -->
+            <div class="placeholder-item">
+                <h3>Psychologist Photo</h3>
+                <div class="size-info">Recommended: 800x500px JPG</div>
+                <div class="placeholder-image">Dr. Imane<br>Belmadani</div>
+                <p><strong>File:</strong> psychologist-placeholder.jpg</p>
+                <p><strong>Temporary Link:</strong></p>
+                <input type="text" value="https://via.placeholder.com/800x500/C2185B/FFFFFF?text=Dr.+Imane+Belmadani" style="width: 100%; padding: 8px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select()">
+            </div>
+            
+            <!-- Cabinet -->
+            <div class="placeholder-item">
+                <h3>Cabinet/Office</h3>
+                <div class="size-info">Recommended: 600x400px JPG</div>
+                <div class="placeholder-image">Cabinet<br>Photo</div>
+                <p><strong>File:</strong> cabinet-placeholder.jpg</p>
+                <p><strong>Temporary Link:</strong></p>
+                <input type="text" value="https://via.placeholder.com/600x400/C2185B/FFFFFF?text=Cabinet" style="width: 100%; padding: 8px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select()">
+            </div>
+            
+            <!-- Service Images -->
+            <div class="placeholder-item">
+                <h3>Individual Therapy</h3>
+                <div class="size-info">Recommended: 600x500px JPG</div>
+                <div class="placeholder-image">Thérapie<br>Individuelle</div>
+                <p><strong>File:</strong> therapy-individual.jpg</p>
+                <input type="text" value="https://via.placeholder.com/600x500/2C3E50/FFFFFF?text=Therapie+Individuelle" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select()">
+            </div>
+            
+            <div class="placeholder-item">
+                <h3>Couple Therapy</h3>
+                <div class="size-info">Recommended: 600x500px JPG</div>
+                <div class="placeholder-image">Thérapie<br>de Couple</div>
+                <p><strong>File:</strong> therapy-couple.jpg</p>
+                <input type="text" value="https://via.placeholder.com/600x500/2C3E50/FFFFFF?text=Therapie+Couple" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select()">
+            </div>
+            
+            <div class="placeholder-item">
+                <h3>Children Therapy</h3>
+                <div class="size-info">Recommended: 600x500px JPG</div>
+                <div class="placeholder-image">Enfants &<br>Adolescents</div>
+                <p><strong>File:</strong> therapy-children.jpg</p>
+                <input type="text" value="https://via.placeholder.com/600x500/2C3E50/FFFFFF?text=Enfants+Ados" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select()">
+            </div>
+            
+            <div class="placeholder-item">
+                <h3>Family Therapy</h3>
+                <div class="size-info">Recommended: 600x500px JPG</div>
+                <div class="placeholder-image">Thérapie<br>Familiale</div>
+                <p><strong>File:</strong> therapy-family.jpg</p>
+                <input type="text" value="https://via.placeholder.com/600x500/2C3E50/FFFFFF?text=Therapie+Familiale" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select()">
+            </div>
+            
+            <div class="placeholder-item">
+                <h3>Online Therapy</h3>
+                <div class="size-info">Recommended: 600x500px JPG</div>
+                <div class="placeholder-image">En Ligne</div>
+                <p><strong>File:</strong> therapy-online.jpg</p>
+                <input type="text" value="https://via.placeholder.com/600x500/2C3E50/FFFFFF?text=En+Ligne" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select()">
+            </div>
+            
+            <div class="placeholder-item">
+                <h3>Psychological Tests</h3>
+                <div class="size-info">Recommended: 600x500px JPG</div>
+                <div class="placeholder-image">Tests<br>Psychotechniques</div>
+                <p><strong>File:</strong> tests-psycho.jpg</p>
+                <input type="text" value="https://via.placeholder.com/600x500/2C3E50/FFFFFF?text=Tests+Psycho" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select()">
+            </div>
+            
+            <!-- Formation Images -->
+            <div class="placeholder-item">
+                <h3>Formation TCC</h3>
+                <div class="size-info">Recommended: 400x300px JPG</div>
+                <div class="placeholder-image">Formation<br>TCC</div>
+                <p><strong>File:</strong> formation-tcc.jpg</p>
+                <input type="text" value="https://via.placeholder.com/400x300/C2185B/FFFFFF?text=Formation+TCC" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select()">
+            </div>
+            
+            <div class="placeholder-item">
+                <h3>Formation Trauma</h3>
+                <div class="size-info">Recommended: 400x300px JPG</div>
+                <div class="placeholder-image">Formation<br>Trauma</div>
+                <p><strong>File:</strong> formation-trauma.jpg</p>
+                <input type="text" value="https://via.placeholder.com/400x300/C2185B/FFFFFF?text=Formation+Trauma" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select()">
+            </div>
+            
+            <div class="placeholder-item">
+                <h3>Formation Enfants</h3>
+                <div class="size-info">Recommended: 400x300px JPG</div>
+                <div class="placeholder-image">Formation<br>Enfants</div>
+                <p><strong>File:</strong> formation-enfants.jpg</p>
+                <input type="text" value="https://via.placeholder.com/400x300/C2185B/FFFFFF?text=Formation+Enfants" style="width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px;" onclick="this.select()">
+            </div>
+        </div>
+        
+        <div style="margin-top: 40px; padding: 20px; background: #FFF9E6; border-radius: 8px; border-left: 4px solid #F39C12;">
+            <h2 style="color: #F39C12; margin-bottom: 10px;">⚠️ Important Reminder</h2>
+            <p style="margin: 0;"><strong>These are temporary placeholders only!</strong> Replace them with professional, high-quality images before launching your website. See IMAGES-GUIDE.md for detailed requirements.</p>
+        </div>
+    </div>
+</body>
+</html>

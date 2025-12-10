@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Centre Imane Belmadani</title>
+    <meta name="description" content="Contactez le Centre Imane Belmadani pour toute question ou information">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="assets/images/logo.png" alt="Centre Imane Belmadani" class="logo-img">
+                    <span class="logo-text">Centre Imane Belmadani</span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Consultations</a></li>
+                    <li><a href="formations.html">Formations</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="appointment.html" class="btn-nav">Prendre RDV</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contactez-nous</h1>
+            <p>Nous sommes là pour répondre à vos questions</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2>Informations de Contact</h2>
+                    <p>N'hésitez pas à nous contacter pour toute question concernant nos services ou pour prendre rendez-vous.</p>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Adresse</h3>
+                            <p>Rue Didouche Mourad<br>Alger Centre, Alger 16000<br>Algérie</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Téléphone</h3>
+                            <p>+213 XXX XXX XXX</p>
+                            <p class="small-text">Du lundi au samedi, 9h-19h</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Email</h3>
+                            <p>contact@imane-psy.dz</p>
+                            <p class="small-text">Réponse sous 24-48h</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>WhatsApp</h3>
+                            <p>+213 XXX XXX XXX</p>
+                            <p class="small-text">Messages uniquement</p>
+                        </div>
+                    </div>
+
+                    <div class="social-media">
+                        <h3>Suivez-nous</h3>
+                        <div class="social-links-large">
+                            <a href="#" aria-label="Facebook">
+                                <i class="fab fa-facebook"></i>
+                                <span>Facebook</span>
+                            </a>
+                            <a href="#" aria-label="Instagram">
+                                <i class="fab fa-instagram"></i>
+                                <span>Instagram</span>
+                            </a>
+                            <a href="#" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin"></i>
+                                <span>LinkedIn</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <h2>Envoyez-nous un Message</h2>
+                        
+                        <div class="form-group">
+                            <label for="contact-nom">Nom *</label>
+                            <input type="text" id="contact-nom" name="nom" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-prenom">Prénom *</label>
+                            <input type="text" id="contact-prenom" name="prenom" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Email *</label>
+                            <input type="email" id="contact-email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-telephone">Téléphone</label>
+                            <input type="tel" id="contact-telephone" name="telephone">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-sujet">Sujet *</label>
+                            <select id="contact-sujet" name="sujet" required>
+                                <option value="">-- Choisir un sujet --</option>
+                                <option value="rendez-vous">Demande de rendez-vous</option>
+                                <option value="information">Demande d'information</option>
+                                <option value="formation">Question sur les formations</option>
+                                <option value="tarifs">Tarifs et paiement</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Message *</label>
+                            <textarea id="contact-message" name="message" rows="6" required placeholder="Écrivez votre message ici..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Envoyer le message
+                        </button>
+
+                        <div class="form-message" id="contactFormMessage"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Opening Hours -->
+    <section class="opening-hours-section">
+        <div class="container">
+            <h2 class="section-title center">Heures d'Ouverture</h2>
+            
+            <div class="hours-grid">
+                <div class="hours-card">
+                    <div class="day-name">Lundi - Jeudi</div>
+                    <div class="hours-time">09:00 - 19:00</div>
+                </div>
+                <div class="hours-card">
+                    <div class="day-name">Vendredi</div>
+                    <div class="hours-time">09:00 - 17:00</div>
+                </div>
+                <div class="hours-card">
+                    <div class="day-name">Samedi</div>
+                    <div class="hours-time">10:00 - 16:00</div>
+                </div>
+                <div class="hours-card closed">
+                    <div class="day-name">Dimanche</div>
+                    <div class="hours-time">Fermé</div>
+                </div>
+            </div>
+
+            <p class="hours-note">
+                <i class="fas fa-info-circle"></i> 
+                Les consultations se font sur rendez-vous uniquement. 
+                Des horaires en soirée peuvent être disponibles sur demande.
+            </p>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title center">Localisation</h2>
+        </div>
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3197.2095417825956!2d3.0588499999999997!3d36.7539!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzbCsDQ1JzE0LjAiTiAzwrAwMycyOS44IkU!5e0!3m2!1sfr!2sdz!4v1234567890123!5m2!1sfr!2sdz" 
+                width="100%" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+        <div class="container">
+            <div class="map-info">
+                <div class="map-info-item">
+                    <i class="fas fa-car"></i>
+                    <p><strong>Parking :</strong> Parking public à proximité</p>
+                </div>
+                <div class="map-info-item">
+                    <i class="fas fa-bus"></i>
+                    <p><strong>Transport :</strong> Accessible en bus et métro</p>
+                </div>
+                <div class="map-info-item">
+                    <i class="fas fa-wheelchair"></i>
+                    <p><strong>Accessibilité :</strong> Accessible aux personnes à mobilité réduite</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title center">Questions Fréquentes - Contact</h2>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Comment prendre rendez-vous ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Vous pouvez prendre rendez-vous en ligne via notre formulaire, par téléphone au +213 XXX XXX XXX, 
+                        ou par WhatsApp. Nous vous confirmerons votre rendez-vous dans les 24h.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Quel est le délai de réponse aux messages ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Nous répondons généralement dans un délai de 24 à 48 heures. Pour les urgences, 
+                        veuillez nous appeler directement.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Puis-je visiter le cabinet avant de prendre rendez-vous ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oui, vous pouvez visiter le cabinet sur rendez-vous. Contactez-nous pour planifier 
+                        une visite découverte sans engagement.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Comment se rendre au cabinet ?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Le cabinet est situé au centre d'Alger, accessible en transport en commun 
+                        (métro, bus) et en voiture. Un parking est disponible à proximité.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Prêt à Commencer ?</h2>
+                <p>Prenez rendez-vous dès maintenant pour votre première consultation</p>
+                <a href="appointment.html" class="btn btn-white">
+                    <i class="fas fa-calendar-alt"></i> Prendre rendez-vous
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="assets/images/logo.png" alt="Centre Imane Belmadani">
+                        <h3>Centre Imane Belmadani</h3>
+                    </div>
+                    <p>Votre bien-être mental est notre priorité. Cabinet de psychologie professionnel à Alger.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="services.html">Consultations</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Nos Services</h4>
+                    <ul>
+                        <li><a href="services.html#individuelle">Thérapie Individuelle</a></li>
+                        <li><a href="services.html#couple">Thérapie de Couple</a></li>
+                        <li><a href="services.html#familiale">Thérapie Familiale</a></li>
+                        <li><a href="services.html#enfants">Enfants & Adolescents</a></li>
+                        <li><a href="services.html#tests">Tests Psychotechniques</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Alger, Algérie</li>
+                        <li><i class="fas fa-phone"></i> +213 XXX XXX XXX</li>
+                        <li><i class="fas fa-envelope"></i> contact@imane-psy.dz</li>
+                        <li>
+                            <div class="social-links">
+                                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Centre Imane Belmadani - Psychologue. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/213XXXXXXXXX" class="whatsapp-float" target="_blank" aria-label="Contact WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Retour en haut">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
